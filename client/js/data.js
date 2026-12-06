@@ -1,7 +1,7 @@
 const items = [
-    { id: 1, title: "Deep Rock Galactic", category: "Co-op / Shooter", description: "A coop shooter where you mine for minerals as dwarfs on another planet", rating: 8, link: "", Image: ""},
-    { id: 2, title: "A Hat in Time", category: "Platformer", description: "A cute platformer with collectathon elements", rating: 9, link: "", Image: ""},
-    { id: 3, title: "Don't Starve Together", category: "Survival", description: "A difficult survial game that can be played in multiplayer", rating: 8, link: "", Image: ""},
+    { id: 1, title: "Deep Rock Galactic", category: "Co-op / Shooter", description: "A coop shooter where you mine for minerals as dwarfs on another planet", rating: 8, link: "https://store.steampowered.com/app/548430/Deep_Rock_Galactic/", image: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/548430/37b58a6c4816ee60b0ca97cb6724d6e904c58c41/header.jpg?t=1790248272"},
+    { id: 2, title: "A Hat in Time", category: "Platformer", description: "A cute platformer with collectathon elements", rating: 9, link: "https://store.steampowered.com/app/253230/A_Hat_in_Time/", image: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/253230/header.jpg?t=1790173529"},
+    { id: 3, title: "Don't Starve Together", category: "Survival", description: "A difficult survial game that can be played in multiplayer", rating: 8, link: "https://store.steampowered.com/app/322330/Dont_Starve_Together/", image: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322330/51e5f44e4e38ce02a985687df4fdc8feb678219b/header.jpg?t=1790287771"},
 ];
 
 function getItemById(id) {
@@ -9,7 +9,7 @@ function getItemById(id) {
 }
 
 function getItemsByRating(rating) {
-  return items.filter(item => item.rating === rating);
+  return items.filter(item => Number(item.rating) === Number(rating));
 }
 
 function getAverageRating() {
