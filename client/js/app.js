@@ -8,6 +8,7 @@ scores.forEach((Number) => {
    sumscores = sumscores + Number;
 });
 
+
 sumscores 
 const averageScore =  sumscores / amountOfSampleItems;
 
