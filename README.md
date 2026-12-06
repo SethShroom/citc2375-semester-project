@@ -12,7 +12,6 @@ TODO
 - Category
 - Description
 - Personal rating
-- ESRB Age rating
 - Steam Page (If avaible)
 - Image
 

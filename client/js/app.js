@@ -18,9 +18,12 @@ const introSentace = "My project is titled " + projectTitle;
 console.log(introSentace);
 
 if(gameHasBeenBeaten) {
-    console.log("I have completed this game")
+    console.log("I have completed this game");
 } else {
-    console.log("I have not completed this game")
+    console.log("I have not completed this game");
 }
+
+console.log("The average rating is: " + getAverageRating());
+console.log("Id 1 is " + getItemById(1).title);
 
 
