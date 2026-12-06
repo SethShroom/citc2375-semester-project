@@ -26,7 +26,7 @@ body {
 
 .item-card{
     border: 6px solid var(--color-border);
-    width: 130%;
+    width: 90%;
     background-color: var(--color-cardback);
     padding: 10px 10px 10px 10px;
     margin-bottom: 20px;
@@ -56,8 +56,10 @@ img {
 }
 
 .item-list {
-    display: flex;
-    flex-wrap: wrap;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+    gap: 10px;
+    align-items: stretch;
 }
 
 .title {
