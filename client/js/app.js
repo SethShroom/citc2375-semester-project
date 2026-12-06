@@ -30,7 +30,7 @@ const itemList = document.querySelector("#item-list");
 const ratingFilter = document.querySelector("#rating-filter");
 
 const lastRating = "lastSelectedRating";
-ratingFilter.value = localStorage.getItem(RATING_FILTER_KEY) || "all";
+ratingFilter.value = localStorage.getItem(lastRating) || "all";
 
 const favorites = "favoriteItemIds";
 
