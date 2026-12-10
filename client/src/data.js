@@ -30,7 +30,7 @@ export const items = [
     description: "A difficult survial game that can be played in multiplayer",
     rating: 8,
     link: "https://store.steampowered.com/app/322330/Dont_Starve_Together/",
-    image: "https://store.steampowered.com/app/322330/Dont_Starve_Together/", image: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322330/51e5f44e4e38ce02a985687df4fdc8feb678219b/header.jpg?t=1790287771"
+    image: "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/322330/51e5f44e4e38ce02a985687df4fdc8feb678219b/header.jpg?t=1790287771"
   },
   {
     id: 4,
