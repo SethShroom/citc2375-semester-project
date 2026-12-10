@@ -1,4 +1,4 @@
-export default function Header() {
+export default function header() {
     return (
         <header>
             <h1>SILLY GAMES I HAVE</h1>
