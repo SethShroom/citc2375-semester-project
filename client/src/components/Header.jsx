@@ -1,13 +1,17 @@
-export default function header() {
-    return (
-        <header>
-            <h1>SILLY GAMES I HAVE</h1>
+import { Link } from "react-router";
 
-            <nav aria-label="Main navigation">
-                <a href="/">Home</a>
-                <a href="/about.html">About</a>
-                <a href="/add.html">Add</a>
-            </nav>
-        </header>
-    );
+export default function Header() {
+  return (
+    <>
+      <header className="site-header">
+        <h1>SILLY GAMES I HAVE</h1>
+      </header>
+
+      <nav aria-label="Main navigation">
+        <Link to="/">Home</Link>{" "}
+        <Link to="/about">About</Link>{" "}
+        <Link to="/add">Add Item</Link>
+      </nav>
+    </>
+  );
 }
